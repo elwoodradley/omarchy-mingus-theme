@@ -1,5 +1,11 @@
 # mingus.
 
+![Mingus desktop](preview.png)
+
+```sh
+omarchy theme install https://github.com/elwoodradley/omarchy-mingus-theme
+```
+
 An independent Omarchy tribute to *Mingus Ah Um*. Parchment text on espresso, a tobacco-colored raised surface, coral focus borders and plum selections.
 
 [View all six wallpapers](sleeves.jpg)
@@ -28,3 +34,4 @@ Tom Marcello photographed Charles Mingus in New York on July 4, 1976. These are 
 - 03 adapts [Minugs 1976](https://commons.wikimedia.org/wiki/File:Minugs_1976.jpg) by [Tom Marcello](https://www.flickr.com/photos/tommarcello/365445060/).
 
 The photographs and their adaptations in 01, 03 and 06 are licensed under [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). AI-assisted edits reinterpret facial and instrument detail, remove the city background and add new crops, ink treatments, repetition or typography. The remaining three designs are AI-generated. All six are formatted for 3840 × 2160 displays.
+The desktop preview includes the adaptation of Tom Marcello’s Charles Mingus 1976. The preview is shared under [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
