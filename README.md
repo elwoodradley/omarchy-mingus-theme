@@ -1,5 +1,9 @@
 # mingus.
 
+Charles Mingus is my favorite jazz musician. A revolutionary, a larger-than-life presence, and an absolute wild man. Put on *Mingus Ah Um* and listen to the jump from “Better Git It in Your Soul” to “Goodbye Pork Pie Hat.” That whole range is right there in the first two tracks.
+
+It’s my favorite album of his, and “Goodbye Pork Pie Hat” is my favorite tune. That’s why it gets the first wallpaper. And, honestly, why I gave it two.
+
 ![Mingus desktop](preview.png)
 
 ```sh
